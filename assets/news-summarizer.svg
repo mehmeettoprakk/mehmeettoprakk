@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200">
+<title>News Summarizer</title>
+<defs><clipPath id="frame"><rect width="144" height="108" rx="5"/></clipPath></defs>
+<path fill="#101b23" d="M0 10H10V0H433L460 27V190H450V200H10V190H0Z"/>
+<path fill="#30414a" stroke="#607078" stroke-width="2" d="M3 12H12V3H431L457 29V185H447V194H13V185H3Z"/>
+<path stroke="#142630" stroke-width="4" d="M18 12H142M18 20H142M18 28H142M315 12H427M315 20H435M315 28H443"/>
+<text x="230" y="25" font-family="Consolas,monospace" font-weight="bold" font-size="15" letter-spacing="3" text-anchor="middle" fill="#e9e2cb">MT / 03</text>
+<rect x="11" y="37" width="438" height="141" rx="10" fill="#c7b7ff" stroke="#16202a" stroke-width="4"/>
+<g transform="translate(26 53)" font-family="Consolas,monospace" font-weight="bold" clip-path="url(#frame)"><rect width="144" height="108" fill="#8c72c7"/><g transform="rotate(-9 72 52)"><path fill="#624c9b" d="M35 20H119V95H35Z"/><path fill="#fff4cf" d="M26 12H110V88H26Z"/><path stroke="#322446" stroke-width="5" d="M34 24H102M34 34H102M72 46H102M72 56H99M72 66H98M34 77H102"/><path fill="#f46845" d="M34 43H65V69H34Z"/><path fill="#ffa457" d="M34 69L50 51 65 69Z"/></g></g>
+<g fill="#14222b" font-family="Segoe UI,Arial,sans-serif"><text x="186" y="77" font-size="25" font-weight="750">News Summarizer</text>
+<text x="187" y="105" font-size="17">Summarizes RSS articles<tspan x="187" dy="21">and sorts them by topic.</tspan></text>
+<text x="187" y="155" font-family="Consolas,monospace" font-size="15" font-weight="bold">Python / LSA</text></g>
+<path stroke="#14222b" fill="none" stroke-width="3" d="M413 157l14-14m-13 0h13v13"/>
+<path fill="#121f29" d="M190 182H270L264 194H196Z"/>
+<path stroke="#dfb36d" stroke-width="8" stroke-dasharray="4 3" d="M199 188H263"/></svg>

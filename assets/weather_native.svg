@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200">
+<title>Local Weather</title>
+<defs><clipPath id="frame"><rect width="144" height="108" rx="5"/></clipPath></defs>
+<path fill="#101b23" d="M0 10H10V0H433L460 27V190H450V200H10V190H0Z"/>
+<path fill="#30414a" stroke="#607078" stroke-width="2" d="M3 12H12V3H431L457 29V185H447V194H13V185H3Z"/>
+<path stroke="#142630" stroke-width="4" d="M18 12H142M18 20H142M18 28H142M315 12H427M315 20H435M315 28H443"/>
+<text x="230" y="25" font-family="Consolas,monospace" font-weight="bold" font-size="15" letter-spacing="3" text-anchor="middle" fill="#e9e2cb">MT / 02</text>
+<rect x="11" y="37" width="438" height="141" rx="10" fill="#a1e7da" stroke="#16202a" stroke-width="4"/>
+<g transform="translate(26 53)" font-family="Consolas,monospace" font-weight="bold" clip-path="url(#frame)"><rect width="144" height="108" fill="#63bcd3"/><circle cx="95" cy="32" r="22" fill="#ffdc63"/><path fill="#fff9db" d="M13 61V49H25V39H39V26H66V35H75V45H94V53H108V64H13Z"/><path fill="#729ec2" d="M13 58H42V52H71V46H93V54H108V64H13Z"/><path fill="#28878a" d="M0 70H25V77H60V84H91V76H116V68H150V110H0Z"/><path fill="#115461" d="M0 96H60V89H96V82H134V75H150V110H0Z"/></g>
+<g fill="#14222b" font-family="Segoe UI,Arial,sans-serif"><text x="186" y="77" font-size="25" font-weight="750">Local Weather</text>
+<text x="187" y="105" font-size="17">Check local conditions<tspan x="187" dy="21">and sunset times.</tspan></text>
+<text x="187" y="155" font-family="Consolas,monospace" font-size="15" font-weight="bold">React Native / Expo</text></g>
+<path stroke="#14222b" fill="none" stroke-width="3" d="M413 157l14-14m-13 0h13v13"/>
+<path fill="#121f29" d="M190 182H270L264 194H196Z"/>
+<path stroke="#dfb36d" stroke-width="8" stroke-dasharray="4 3" d="M199 188H263"/></svg>

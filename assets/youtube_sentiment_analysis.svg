@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200">
+<title>Comment Sentiment</title>
+<defs><clipPath id="frame"><rect width="144" height="108" rx="5"/></clipPath></defs>
+<path fill="#101b23" d="M0 10H10V0H433L460 27V190H450V200H10V190H0Z"/>
+<path fill="#30414a" stroke="#607078" stroke-width="2" d="M3 12H12V3H431L457 29V185H447V194H13V185H3Z"/>
+<path stroke="#142630" stroke-width="4" d="M18 12H142M18 20H142M18 28H142M315 12H427M315 20H435M315 28H443"/>
+<text x="230" y="25" font-family="Consolas,monospace" font-weight="bold" font-size="15" letter-spacing="3" text-anchor="middle" fill="#e9e2cb">MT / 04</text>
+<rect x="11" y="37" width="438" height="141" rx="10" fill="#ffcf72" stroke="#16202a" stroke-width="4"/>
+<g transform="translate(26 53)" font-family="Consolas,monospace" font-weight="bold" clip-path="url(#frame)"><rect width="144" height="108" fill="#ed805a"/><path fill="#32304a" d="M62 38H131V83H118V97L101 83H62Z"/><path fill="#fffbdd" d="M14 12H94V63H46L30 78V63H14Z"/><path fill="#322639" d="M34 25h7v11h-7zm33 0h7v11h-7zM40 43H67V49H40Z"/><path fill="#fff1d6" d="M103 50l17 11-17 11z"/></g>
+<g fill="#14222b" font-family="Segoe UI,Arial,sans-serif"><text x="186" y="77" font-size="22" font-weight="750">Comment Sentiment</text>
+<text x="187" y="105" font-size="17">Analyzes sentiment in<tspan x="187" dy="21">YouTube comments.</tspan></text>
+<text x="187" y="155" font-family="Consolas,monospace" font-size="15" font-weight="bold">Python / ANN</text></g>
+<path stroke="#14222b" fill="none" stroke-width="3" d="M413 157l14-14m-13 0h13v13"/>
+<path fill="#121f29" d="M190 182H270L264 194H196Z"/>
+<path stroke="#dfb36d" stroke-width="8" stroke-dasharray="4 3" d="M199 188H263"/></svg>

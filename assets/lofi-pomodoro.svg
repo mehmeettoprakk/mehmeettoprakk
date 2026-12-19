@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200">
+<title>Lofi Pomodoro</title>
+<defs><clipPath id="frame"><rect width="144" height="108" rx="5"/></clipPath></defs>
+<path fill="#101b23" d="M0 10H10V0H433L460 27V190H450V200H10V190H0Z"/>
+<path fill="#30414a" stroke="#607078" stroke-width="2" d="M3 12H12V3H431L457 29V185H447V194H13V185H3Z"/>
+<path stroke="#142630" stroke-width="4" d="M18 12H142M18 20H142M18 28H142M315 12H427M315 20H435M315 28H443"/>
+<text x="230" y="25" font-family="Consolas,monospace" font-weight="bold" font-size="15" letter-spacing="3" text-anchor="middle" fill="#e9e2cb">MT / 01</text>
+<rect x="11" y="37" width="438" height="141" rx="10" fill="#ff986e" stroke="#16202a" stroke-width="4"/>
+<g transform="translate(26 53)" font-family="Consolas,monospace" font-weight="bold" clip-path="url(#frame)"><rect width="144" height="108" fill="#d46056"/><circle cx="74" cy="30" r="24" fill="#ffc268"/><path fill="#814756" d="M0 57L42 27 86 63 109 36 158 70V110H0Z"/><path fill="#372845" d="M0 40L80 86 160 44V110H0Z"/><rect x="34" y="36" width="84" height="49" rx="9" fill="#ff7353"/><rect x="40" y="42" width="72" height="33" rx="5" fill="#292039"/><text x="76" y="66" font-size="22" text-anchor="middle" fill="#ffdc90">25:00</text><path stroke="#fff0be" stroke-width="4" d="M48 80h10m5 0h10"/></g>
+<g fill="#14222b" font-family="Segoe UI,Arial,sans-serif"><text x="186" y="77" font-size="25" font-weight="750">Lofi Pomodoro</text>
+<text x="187" y="105" font-size="17">Focus for 25 minutes<tspan x="187" dy="21">to the sound of rain.</tspan></text>
+<text x="187" y="155" font-family="Consolas,monospace" font-size="15" font-weight="bold">Next.js / Web</text></g>
+<path stroke="#14222b" fill="none" stroke-width="3" d="M413 157l14-14m-13 0h13v13"/>
+<path fill="#121f29" d="M190 182H270L264 194H196Z"/>
+<path stroke="#dfb36d" stroke-width="8" stroke-dasharray="4 3" d="M199 188H263"/></svg>

@@ -1,63 +1,20 @@
-![Profile Views](https://komarev.com/ghpvc/?username=mehmeettoprakk&label=PROFILE+VIEWS&color=0e75b6&style=flat)
+<img src="assets/studio.png" width="100%" alt="Pixel art of Mehmet Toprak holding a game cartridge beside a retro computer, a Pomodoro timer and a phone showing the weather.">
 
-<h1 align="center">Hi 👋, I'm Mehmet Toprak</h1>
-<h3 align="center">Frontend Developer • JavaScript Enthusiast • React Lover ⚛️</h3>
+<h1>Mehmet Toprak</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=520&lines=I+build+interactive+web+experiences.;React+is+my+comfort+zone.;Learning+never+stops.;Let’s+turn+ideas+into+code+🚀" />
-</p>
+<p>I got my start making games with Unity and C#. These days I build web interfaces with React and mobile apps with React Native. Two of my projects are sitting on the desk above. The red timer plays the sound of rain while you focus, and the phone shows the local weather.</p>
 
----
+<p><a href="https://toprak-mehmeet.itch.io">My first games ↗</a>　·　<a href="https://www.linkedin.com/in/mehmeettoprakk/">LinkedIn</a>　·　<a href="mailto:mehmettoprak226@gmail.com">Email</a></p>
 
-## 🧠 About Me
+<h2>Project Collection</h2>
 
-- 🎮 Started my journey with **Game Development**, evolved into **Web Development**
-- ⚛️ Focused on **React.js**, **JavaScript**, and modern frontend tools
-- 🔧 Love building clean, scalable, and user-friendly interfaces
-- 📚 Always improving my skills & exploring new technologies
-- 📫 Reach me at **mehmettoprak226@gmail.com**
-- 🎮 First game projects → [itch.io](https://toprak-mehmeet.itch.io)
+<p align="center"><a href="https://github.com/mehmeettoprakk/lofi-pomodoro"><img width="49%" src="assets/lofi-pomodoro.svg" alt="Lofi Pomodoro — Focus for 25 minutes with the sound of waves, rain or a crackling fire."></a> <a href="https://github.com/mehmeettoprakk/weather_native"><img width="49%" src="assets/weather_native.svg" alt="Local Weather — Check local temperature, humidity, wind speed and sunrise times."></a></p>
 
----
+<p align="center"><a href="https://github.com/mehmeettoprakk/news-summarizer"><img width="49%" src="assets/news-summarizer.svg" alt="News Summarizer — Summarizes news from RSS feeds and sorts articles by topic."></a> <a href="https://github.com/mehmeettoprakk/youtube_sentiment_analysis"><img width="49%" src="assets/youtube_sentiment_analysis.svg" alt="Comment Sentiment — Uses a neural network to classify sentiment in YouTube comments."></a></p>
 
-## 🛠️ Tech Stack
+<p align="right"><a href="https://github.com/mehmeettoprakk?tab=repositories">View all projects →</a></p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,git,github,unity,csharp&theme=dark" />
-</p>
+<h2>Tech Stack</h2>
 
----
+<p><code>JavaScript</code> <code>React</code> <code>Next.js</code> <code>React Native</code> <code>HTML</code> <code>CSS</code> <code>Node.js</code> <code>Python</code> <code>Unity</code> <code>C#</code> <code>Git</code></p>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mehmeettoprakk&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=mehmeettoprakk&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehmeettoprakk&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mehmeettoprakk/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:mehmettoprak226@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://toprak-mehmeet.itch.io" target="_blank">
-    <img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" />
-  </a>
-</p>
-
----
-
-## ⚡ Fun Fact
-
-> I break things on purpose — just to rebuild them better.  
-> ☕ Coffee + 💻 Code = ❤️
