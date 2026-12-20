@@ -1,20 +1,21 @@
-<img src="assets/studio.png" width="100%" alt="Pixel art of Mehmet Toprak holding a game cartridge beside a retro computer, a Pomodoro timer and a phone showing the weather.">
+<img width="100%" src="assets/room.svg" alt="Mehmet in his pixel art studio on a rainy night">
 
-<h1>Mehmet Toprak</h1>
+<img width="100%" src="assets/player.svg" alt="Mehmet Toprak · Frontend developer · From Unity to React and React Native">
 
-<p>I got my start making games with Unity and C#. These days I build web interfaces with React and mobile apps with React Native. Two of my projects are sitting on the desk above. The red timer plays the sound of rain while you focus, and the phone shows the local weather.</p>
+<h2>Cartridge Library</h2>
 
-<p><a href="https://toprak-mehmeet.itch.io">My first games ↗</a>　·　<a href="https://www.linkedin.com/in/mehmeettoprakk/">LinkedIn</a>　·　<a href="mailto:mehmettoprak226@gmail.com">Email</a></p>
+<p align="center"><a href="https://github.com/mehmeettoprakk/lofi-pomodoro"><img width="49%" src="assets/lofi-pomodoro.svg" alt="Lofi Pomodoro"></a> <a href="https://github.com/mehmeettoprakk/weather_native"><img width="49%" src="assets/weather_native.svg" alt="Local Weather"></a></p>
 
-<h2>Project Collection</h2>
+<p align="center"><a href="https://github.com/mehmeettoprakk/news-summarizer"><img width="49%" src="assets/news-summarizer.svg" alt="News Summarizer"></a> <a href="https://github.com/mehmeettoprakk/youtube_sentiment_analysis"><img width="49%" src="assets/youtube_sentiment_analysis.svg" alt="Comment Sentiment"></a></p>
 
-<p align="center"><a href="https://github.com/mehmeettoprakk/lofi-pomodoro"><img width="49%" src="assets/lofi-pomodoro.svg" alt="Lofi Pomodoro — Focus for 25 minutes with the sound of waves, rain or a crackling fire."></a> <a href="https://github.com/mehmeettoprakk/weather_native"><img width="49%" src="assets/weather_native.svg" alt="Local Weather — Check local temperature, humidity, wind speed and sunrise times."></a></p>
+<p align="right"><a href="https://github.com/mehmeettoprakk?tab=repositories">All repositories ↗</a></p>
 
-<p align="center"><a href="https://github.com/mehmeettoprakk/news-summarizer"><img width="49%" src="assets/news-summarizer.svg" alt="News Summarizer — Summarizes news from RSS feeds and sorts articles by topic."></a> <a href="https://github.com/mehmeettoprakk/youtube_sentiment_analysis"><img width="49%" src="assets/youtube_sentiment_analysis.svg" alt="Comment Sentiment — Uses a neural network to classify sentiment in YouTube comments."></a></p>
+<img width="100%" src="assets/tree.svg" alt="Web and mobile development, game development and data analysis">
 
-<p align="right"><a href="https://github.com/mehmeettoprakk?tab=repositories">View all projects →</a></p>
+<img width="100%" src="assets/run.svg" alt="32 contributions in the year ending 2026-12-19">
 
-<h2>Tech Stack</h2>
+<img width="100%" src="assets/badges.svg" alt="Achievements earned for games, stars and repositories">
 
-<p><code>JavaScript</code> <code>React</code> <code>Next.js</code> <code>React Native</code> <code>HTML</code> <code>CSS</code> <code>Node.js</code> <code>Python</code> <code>Unity</code> <code>C#</code> <code>Git</code></p>
+<h2>Save Game</h2>
 
+<p align="center"><a href="https://toprak-mehmeet.itch.io"><img width="32%" src="assets/link0.svg" alt="My games"></a> <a href="https://www.linkedin.com/in/mehmeettoprakk/"><img width="32%" src="assets/link1.svg" alt="LinkedIn"></a> <a href="mailto:mehmettoprak226@gmail.com"><img width="32%" src="assets/link2.svg" alt="Email"></a></p>
