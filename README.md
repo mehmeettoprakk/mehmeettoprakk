@@ -12,7 +12,7 @@
 
 <img width="100%" src="assets/tree.svg" alt="Web and mobile development, game development and data analysis">
 
-<img width="100%" src="assets/run.svg" alt="34 contributions in the year ending 2026-12-25">
+<img width="100%" src="assets/run.svg" alt="34 contributions in the year ending 2026-12-26">
 
 <img width="100%" src="assets/badges.svg" alt="Achievements earned for games, stars and repositories">
 
