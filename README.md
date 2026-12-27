@@ -18,4 +18,4 @@
 
 <h2>Save Game</h2>
 
-<p align="center"><a href="https://toprak-mehmeet.itch.io"><img width="32%" src="assets/link0.svg" alt="My games"></a> <a href="https://www.linkedin.com/in/mehmeettoprakk/"><img width="32%" src="assets/link1.svg" alt="LinkedIn"></a> <a href="mailto:mehmettoprak226@gmail.com"><img width="32%" src="assets/link2.svg" alt="Email"></a></p>
+<p align="center"><a href="https://toprak-mehmeet.itch.io"><img width="32%" src="assets/link0.svg" alt="My game"></a> <a href="https://www.linkedin.com/in/mehmeettoprakk/"><img width="32%" src="assets/link1.svg" alt="LinkedIn"></a> <a href="mailto:mehmettoprak226@gmail.com"><img width="32%" src="assets/link2.svg" alt="Email"></a></p>
